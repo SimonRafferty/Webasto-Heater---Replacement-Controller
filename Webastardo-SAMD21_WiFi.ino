@@ -50,17 +50,17 @@
 
 #ifdef BLYNK_ENABLE
   //**BLYNK Defines MUST be before Includes
-  #define BLYNK_TEMPLATE_ID "TMPL8IdBmJHX"
-  #define BLYNK_DEVICE_NAME "Office Heating"
-  #define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
+  #define BLYNK_TEMPLATE_ID "#############"
+  #define BLYNK_DEVICE_NAME "###############"
+  #define BLYNK_AUTH_TOKEN "##############"
 #endif
 
 #include <math.h> // needed to perform some calculations
 #ifdef M0_WIFI_ENABLE
   #include <SPI.h>
   #include <WiFi101.h>
-  #define SECRET_SSID "YOUR_WIFI_SSID"
-  #define SECRET_PASS "YOUR_WIFI_PASSWORD"
+  #define SECRET_SSID "############"
+  #define SECRET_PASS "############"
 #endif
 
 #ifdef BLYNK_ENABLE
